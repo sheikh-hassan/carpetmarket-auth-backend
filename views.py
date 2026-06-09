@@ -1035,6 +1035,8 @@ class GoogleCallbackView(APIView):
         except Exception as e:
             # Log the error for debugging
             import logging
+import utils.transport
+import utils.session
             logger = logging.getLogger(__name__)
             logger.error(f"Google OAuth error: {str(e)}")
 
